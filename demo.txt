@@ -1,0 +1,99 @@
+FOOD DELIVERY SYSTEM - INTERACTIVE DEMO
+=======================================
+
+This file demonstrates how to use the interactive Food Delivery System.
+
+PRE-LOADED DUMMY DATA:
+======================
+Users:
+- john_doe (password: password123)
+- jane_smith (password: password456) 
+- bob_wilson (password: password789)
+
+Restaurants:
+1. Pizza Palace (4 menu items)
+2. Burger House (4 menu items)
+3. Sushi Master (4 menu items)
+
+Delivery Partners:
+- Mike Johnson (Motorcycle)
+- Sarah Davis (Bicycle)
+- Tom Wilson (Car)
+
+HOW TO USE THE SYSTEM:
+======================
+
+1. RUN THE APPLICATION:
+   java Main
+
+2. MAIN MENU OPTIONS:
+   1. User Registration - Create new user account
+   2. User Login - Login with existing credentials
+   3. User Dashboard - Access user features (requires login)
+   4. View All Restaurants - See all available restaurants
+   5. Search Restaurants - Search by name or cuisine
+   6. View All Users - See all registered users
+   7. View All Orders - See all system orders
+   8. Exit - Close the application
+
+3. USER DASHBOARD FEATURES (after login):
+   1. Browse Restaurants - View restaurant details and menus
+   2. Place New Order - Create and place food orders
+   3. View My Orders - See your order history
+   4. Search Menu Items - Search for specific food items
+   5. Update Profile - Modify your account information
+   6. Back to Main Menu - Return to main menu
+
+4. ORDERING PROCESS:
+   - Select a restaurant
+   - Browse available menu items
+   - Add items to your order
+   - Remove items if needed
+   - View order summary
+   - Confirm and place order
+   - System automatically processes payment and assigns delivery
+
+5. SEARCH FEATURES:
+   - Search restaurants by name
+   - Search menu items by name or description
+   - Results show availability and pricing
+
+6. SYSTEM FEATURES:
+   - Real-time order tracking
+   - Automatic delivery partner assignment
+   - Payment processing simulation
+   - Order status updates
+   - User profile management
+
+SAMPLE INTERACTION FLOW:
+========================
+1. Start application: java Main
+2. Choose option 2 (User Login)
+3. Enter username: john_doe
+4. Enter password: password123
+5. Choose option 3 (User Dashboard)
+6. Choose option 1 (Browse Restaurants)
+7. Select restaurant number to view menu
+8. Choose option 2 (Place New Order)
+9. Follow ordering process
+10. Confirm order placement
+
+FEATURES DEMONSTRATED:
+======================
+- User authentication and registration
+- Restaurant browsing and menu viewing
+- Dynamic order creation and management
+- Real-time search functionality
+- Order tracking and status updates
+- Payment processing simulation
+- Delivery partner assignment
+- Profile management
+- Comprehensive data management
+
+The system provides a complete food delivery experience with:
+- Multiple restaurants and cuisines
+- Extensive menu options
+- Interactive ordering process
+- Real-time order tracking
+- User account management
+- Search and discovery features
