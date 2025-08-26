@@ -45,6 +45,9 @@ The Food Delivery System is a **production-ready Java application** that demonst
 
 ### 📐 High-Level Architecture
 
+<img width="1960" height="2488" alt="image" src="https://github.com/user-attachments/assets/d810f347-610a-466d-b231-9b95878524f4" />
+
+
 ```mermaid
 graph TB
     subgraph "Presentation Layer"
